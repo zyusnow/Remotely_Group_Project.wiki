@@ -11,6 +11,20 @@
 | email         | varchar   | not null, unique          |
 | createdAt    | timestamp | not null                  |
 
+### products
+
+
+
+### order_items
+
+### orders
+
+### reviews
+
+### categories
+
+### carts
+
 ### cart_items
 
 | column name | data type | details                 |
