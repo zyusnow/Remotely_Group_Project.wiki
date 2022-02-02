@@ -37,12 +37,50 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 
 # Products
 ## View Products
+* As a logged in or logged out user, I would like to be able to find all the products that are selling for me.
 
 ## Create Products
+* As a logged in user, if I'm the seller, I would be able to create and sell products on my dashboard.
+  * **When** I click the `create` button to create a new product,
+    * **Then** I will be redirected to the `/products/create` api route, where I can fill out a form to create a new product.
 
-## Edit/Delete Products
+## Edit Products
+* As a logged in user, if I'm the seller, I would be able to edit my products on my dashboard.
+  * **When** I click the `edit` button for a product,
+    * **Then** I will be redirected to the `/product/:productId/edit` route.
+
+## Delete Products
+* As a logged in user, if I'm the seller, I would be able to delete my products on my dashboard.
+  * **When** I click the `delete` button for a product,
+    * **Then** the selected product will be deleted, and the contents of the `/users/:userId` route will be updated.
 
 # Cart
-# Reviews/Comments
+## View Products in my Cart
+* As a logged in user, I would like to be able to view the products saved in my cart
+  * so I can track what i'm going to purchase
+
+## Add Products to my Cart
+* As a logged in user, I would like to be able to add to my cart
+  * so I can track what i'm going to purchase
+* As a logged in user, I would like to be able to select the quantity of this product
+
+## Edit/Remove Products in my Cart
+* As a logged in user, I would like to be able to edit the quantity of products saved in my cart
+* As a logged in user, I would like to be able to remove any products saved in my cart that I don't want to purchase any more. 
+
+# Comments
+## View Comments
+* As a logged in user, I should be able to see reviews for products on the product page
+  * **Then** I can have a general idea which product is good to purchase
+
+## Create Comments
+* As a logged in user, I should be able to create reviews on the product page
+  * **Then** I can share my experience with the product.
+
+## Edit/Delete Comments
+* As a logged in user, I should be able to edit/delete reviews on the product page when I need to
 
 # Search
+* As a logged in or logged out user, I would like to be able to search products via search bar
+  * **Then** I can find products that I need more quickly
+* Bonus: As a logged in or logged out user, I would like to be able to search products based on categories
