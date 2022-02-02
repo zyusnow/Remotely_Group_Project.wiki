@@ -10,3 +10,12 @@
 | hashedPassword      | varchar   | not null                  |
 | email         | varchar   | not null, unique          |
 | createdAt    | timestamp | not null                  |
+
+### cart_items
+
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| productId   | int       | not null                |
+| cartId      | int       | not null                |
+| quantity    | int       | not null                |
