@@ -33,3 +33,10 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying products on main page.
       * So that I can easily log out to keep my information secure.
+
+
+# Products
+
+# Reviews/Comments
+
+# Search
