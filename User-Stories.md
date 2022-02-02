@@ -83,4 +83,15 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 # Search
 * As a logged in or logged out user, I would like to be able to search products via search bar
   * **Then** I can find products that I need more quickly
-* Bonus: As a logged in or logged out user, I would like to be able to search products based on categories
+
+
+# Bonus: 
+## Categories
+* As a logged in or logged out user, I would like to be able to search products based on categories
+
+## Orders
+* As a logged in, I would like to be able to make an order via my cart
+  * **Then** I can purchase products that I like.
+* As a logged in, I would like to be able to view my previous order
+  * **Then** I can track what I purchased in the past
+
