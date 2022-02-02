@@ -11,7 +11,7 @@
 | email         | varchar   | not null, unique          |
 | createdAt    | timestamp | not null                  |
 
-### products
+### `products`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
@@ -23,7 +23,7 @@
 | quantity    | int       |                         |
 | categoryId  | int       | foreign key             |
 
-### order_items
+### `order_items`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
@@ -31,14 +31,14 @@
 | productId   | int       | not null, foreign key   |
 | orderId     | int       | not null, foreign key   |
 
-### orders
+### `orders`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
 | id          | int       | not null, pk, increment |
 | userId      | int       | not null, foreign key   |
 
-### reviews
+### `reviews`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
@@ -48,14 +48,14 @@
 | rating      | int       | not null                |
 | comment     | string    |                         |
 
-### categories
+### `categories`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
 | id          | int       | not null, pk, increment |
 | name        | string    |                         |
 
-### carts
+### `carts`
 
 
 | column name | data type | details                 |
@@ -63,7 +63,7 @@
 | id          | int       | not null, pk, increment |
 | userId      | int       | not null, foreign key   |
 
-### cart_items
+### `cart_items`
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
