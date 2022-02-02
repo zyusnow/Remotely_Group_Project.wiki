@@ -36,6 +36,11 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 
 
 # Products
+## View Products
+
+## Create Products
+
+## Edit/Delete Products
 
 # Reviews/Comments
 
