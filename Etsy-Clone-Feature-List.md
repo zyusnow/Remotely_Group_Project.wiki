@@ -31,7 +31,7 @@ We have yet to come up with a name for our Etsy clone, but it is a place for use
 
 * Logged in users can search for a product by name or category 
 
-
+## BONUS
 ## 6. Categories
 
 * Users can add categories to their products
