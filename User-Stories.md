@@ -39,7 +39,6 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
   * As the seller,
     * I can view, create and make change on the products.
   * As the buyer,
-    * I can view, create and make change on the products.
     * Bonus: I can view my previous orders that I made.
       
 
@@ -98,8 +97,8 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 * As a logged in or logged out user, I would like to be able to search products based on categories
 
 ## Orders
-* As a logged in, I would like to be able to make an order via my cart
+* As a logged in user, I would like to be able to make an order via my cart
   * **Then** I can purchase products that I like.
-* As a logged in, I would like to be able to view my previous order
+* As a logged in user, I would like to be able to view my previous order
   * **Then** I can track what I purchased in the past
 
