@@ -34,6 +34,14 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
     * I can log out of my account and be redirected to a page displaying products on main page.
       * So that I can easily log out to keep my information secure.
 
+## Dashboard
+* As a logged in user, I would be able to see my dashboard
+  * As the seller,
+    * I can view, create and make change on the products.
+  * As the buyer,
+    * I can view, create and make change on the products.
+    * Bonus: I can view my previous orders that I made.
+      
 
 # Products
 ## View Products
