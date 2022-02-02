@@ -22,8 +22,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Reviews
 - View reviews on a product - GET `/api/products/<int:productId>/reviews`
 - Add review on a product - POST `/api/products/<int:productId>/reviews`
-- Edit a review - DELETE `/api/reviews/<int:reviewId>`
-- Delete a review - PUT `/api/reviews/<int:reviewId>`
+- Edit a review - PUT `/api/reviews/<int:reviewId>`
+- Delete a review - DELETE `/api/reviews/<int:reviewId>`
 
 ## Categories
 - View products based on Category - GET `/api/categories/products`
