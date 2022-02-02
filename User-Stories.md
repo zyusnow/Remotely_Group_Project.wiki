@@ -42,6 +42,7 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 
 ## Edit/Delete Products
 
+# Cart
 # Reviews/Comments
 
 # Search
