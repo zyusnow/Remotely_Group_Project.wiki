@@ -1,0 +1,29 @@
+# API-Routes
+
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+
+## Users
+- `Signup` - POST `/api/users`
+- `Login` - POST `/api/session`
+- `Logout` - DELETE `/api/session`
+
+## Products
+- View products - GET `/api/products`
+- Add products - POST `/api/products`
+- View a specific product - GET `/api/products/:productId`
+- Edit a product - PUT `/api/products/:productId`
+- Delete a product - DELETE `/api/products/:productId`
+
+## Cart
+- View cart - GET `/api/cart/cartId`
+- Edit a cart - PUT `/api/cart/cartId`
+- Empty cart - DELETE `/api/cart/cartId`
+
+## Reviews
+- View reviews on a product - GET `/api/products/:productId/reviews`
+- Add review on a product - POST `/api/products/:productId/reviews`
+- Edit a review - DELETE `/api/reviews/:reviewId`
+- Delete a review - PUT `/api/reviews/:reviewId`
+
+## Categories
+- View Category listings - GET `/api/categories`
