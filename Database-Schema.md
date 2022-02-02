@@ -13,23 +13,61 @@
 
 ### products
 
-
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| userId      | int       | not null, foreign key   |
+| image       | string    |                         |
+| price       | int       | not null                |
+| description | string    |                         |
+| quantity    | int       |                         |
+| categoryId  | int       | foreign key             |
 
 ### order_items
 
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| productId   | int       | not null, foreign key   |
+| orderId     | int       | not null, foreign key   |
+
 ### orders
+
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| userId      | int       | not null, foreign key   |
 
 ### reviews
 
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| productId   | int       | not null, foreign key   |
+| userId      | int       | not null, foreign key   |
+| rating      | int       | not null                |
+| comment     | string    |                         |
+
 ### categories
 
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| name        | string    |                         |
+
 ### carts
+
+
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | int       | not null, pk, increment |
+| userId      | int       | not null, foreign key   |
 
 ### cart_items
 
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
 | id          | int       | not null, pk, increment |
-| productId   | int       | not null                |
-| cartId      | int       | not null                |
+| productId   | int       | not null, foreign key   |
+| cartId      | int       | not null, foreign key   |
 | quantity    | int       | not null                |
