@@ -28,7 +28,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Categories
 - View products based on Category - GET `/api/categories`
 
-Bonus
+# Bonus
 ## Orders
 - View list of orders pertaining to a user - GET `/api/orders`
 - View a particular order - GET `/api/orders/<int:orderId>`
