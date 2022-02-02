@@ -1,3 +1,8 @@
+
+# Database Schema
+
+![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1643761533/Etsy_Shop_v64j5v.png)
+
 ### `users`
 
 | column name   | data type | details                   |
