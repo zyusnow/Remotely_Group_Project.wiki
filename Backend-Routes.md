@@ -24,7 +24,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - Delete a product - DELETE `/api/products/<int:productId>`
 
 ### Search
-- Search for a product based on keyword - GET `products/search`
+- Search for a product based on keyword - GET `/products/search`
 
 ## `/carts`
 ### Cart page
