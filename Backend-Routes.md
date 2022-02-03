@@ -7,6 +7,9 @@ This web app uses the following API routes to dynamically update the page to cre
 - `Login` - POST `/api/session`
 - `Logout` - DELETE `/api/session`
 
+## Home Page
+- `/` - GET `/`
+
 ## Products
 - View products - GET `/api/products`
 - Add products - POST `/api/products`
