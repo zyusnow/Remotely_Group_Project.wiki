@@ -34,6 +34,7 @@
 | id          | int       | not null, pk, increment |
 | productId   | int       | not null, foreign key   |
 | orderId     | int       | not null, foreign key   |
+| quantity    | int       | not null                |
 
 * `productId` references `products` table
 * `orderId` references `orders` table
