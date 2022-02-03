@@ -2,15 +2,21 @@
 
 ## `/login`
 ### Log in page
-* `GET /login`
-* `POST /login`
+* GET `/login`
+* POST `/login`
 
 ## `/signup`
 ### Sign up page
-* `GET /signup`
-* `POST /signup`
+* GET `/signup`
+* POST `/signup`
+
+## `/profile`
+### Profile page
+* GET `/profile`
 
 ## `/`
+### Home page
+* GET `/`
 
 ## `/products`
 ### Products page
@@ -20,18 +26,11 @@
 * Edit a product - PUT `/products/<int:productId>`
 * Delete a product - DELETE `/products/<int:productId>`
 
-## `/carts`
+## `/cart`
 ### Cart page
-* View cart - GET `/carts/<int:cartId>`
-* Edit a cart - PUT `/carts/<int:cartId>`
-* Empty cart - DELETE `/carts/<int:cartId>`
-
-## `/reviews`
-### Reviews
-* View reviews on a product - GET `/products/<int:productId>/reviews`
-* Add a review on a product - POST `/products/<int:productId>/reviews`
-* Edit a review - PUT `/reviews/<int:reviewId>`
-* Delete a review - DELETE `/reviews/<int:reviewId>`
+* View cart - GET `/cart`
+* Edit a cart - PUT `/cart`
+* Empty cart - DELETE `/cart`
 
 ## `/categories`
 ### Categories
