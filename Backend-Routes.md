@@ -2,6 +2,10 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## `/`
+### Splash Page/ Home Page
+- GET `/`
+
 ## `/session`
 ### Users - Login and Logout
 - Login - POST `/api/session`
@@ -10,10 +14,6 @@ This web app uses the following API routes to dynamically update the page to cre
 ## `/users`
 ### Users - Signup
 - Signup - POST `/api/users`
-
-## `/`
-### Home Page
-- GET `/`
 
 ## `/products`
 ### Products page
@@ -48,4 +48,4 @@ This web app uses the following API routes to dynamically update the page to cre
 ## `/orders`
 ### Orders
 - View list of orders pertaining to a user - GET `/api/orders`
-- View a particular order - GET `/api/orders/<int:orderId>`
+- View a specific order - GET `/api/orders/<int:orderId>`
