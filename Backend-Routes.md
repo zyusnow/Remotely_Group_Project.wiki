@@ -24,12 +24,12 @@ This web app uses the following API routes to dynamically update the page to cre
 - Delete a product - DELETE `/api/products/<int:productId>`
 
 ### Search
-- Search for a product based on keyword - GET `/products/search`
+- Search for a product based on keyword - GET `/api/products/search`
 
 ## `/carts`
 ### Cart page
 - View cart - GET `/api/carts/<int:cartId>`
-- Add to cart - POST `/api/carts/<int:cartId>`
+- Add a cart - POST `/api/carts/<int:cartId>`
 - Edit a cart - PUT `/api/carts/<int:cartId>`
 - Empty cart - DELETE `/api/carts/<int:cartId>`
 
@@ -42,7 +42,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## `/categories`
 ### Categories
-* View products based on Category - GET `/categories/<int:categoryId>/products`
+* View products based on Category - GET `/api/categories/<int:categoryId>/products`
 
 # Bonus
 ## `/orders`
