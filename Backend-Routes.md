@@ -23,6 +23,12 @@ This web app uses the following API routes to dynamically update the page to cre
 - Edit a cart - PUT `/api/carts/<int:cartId>`
 - Empty cart - DELETE `/api/carts/<int:cartId>`
 
+## Reviews
+- View reviews on a product - GET `/api/products/<int:productId>/reviews`
+- Add review on a product - POST `/api/products/<int:productId>/reviews`
+- Edit a review - PUT `/api/reviews/<int:reviewId>`
+- Delete a review - DELETE `/api/reviews/<int:reviewId>`
+
 ## Search
 - Search for a product based on keyword - GET `products/search`
 
