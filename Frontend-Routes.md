@@ -22,7 +22,7 @@
 - `/cart`
 
 ### Categories page
-- `/categories/:categoryname`
+- `/categories/:categoryId`
 
 ## Bonus
 ### Orders page
