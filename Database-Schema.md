@@ -19,6 +19,7 @@
 | userId      | int       | not null, foreign key   |
 | image       | string    |                         |
 | price       | int       | not null                |
+| title       | string    | not null                |
 | description | string    |                         |
 | quantity    | int       |                         |
 | categoryId  | int       | foreign key             |
