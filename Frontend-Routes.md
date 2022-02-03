@@ -21,10 +21,10 @@
 ### Cart page
 - `/cart`
 
-### Categories
-- `categories/:categoryname`
+### Categories page
+- `/categories/:categoryname`
 
 ## Bonus
-### Orders
+### Orders page
 * View list of orders pertaining to a user - `/orders`
 * View a particular order - `/orders/:orderId`
