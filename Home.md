@@ -1,4 +1,4 @@
-Welcome to the Group_Project wiki!
+We have yet to come up with a name for our Etsy clone, but it is a place for users to come and sell their products and search for products to purchase!
 
 ## [Feature List](./Etsy-Clone-Feature-List)
 List of features needed for the minimum viable product, MVP
