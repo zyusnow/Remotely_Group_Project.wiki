@@ -1,6 +1,6 @@
 
 
-![Database Schema Visual](https://res.cloudinary.com/dkownhyts/image/upload/v1643848846/updated-db-diagram_j8uswu.png)
+![Database Schema Visual](https://res.cloudinary.com/dkownhyts/image/upload/v1643927901/etsy-shop-db_akngfy.png)
 
 ### `users`
 
