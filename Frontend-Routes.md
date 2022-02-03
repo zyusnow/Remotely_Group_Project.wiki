@@ -1,43 +1,30 @@
 # User-facing routes
 
-## `/login`
-### Log in page
-* GET `/login`
-* POST `/login`
+### Splash/Home page
+- `/`
 
-## `/signup`
-### Sign up page
-* GET `/signup`
-* POST `/signup`
+### Login page 
+- `/login`
 
-## `/profile`
-### Profile page
-* GET `/profile`
+### Signup Page
+- `/signup`
 
-## `/`
-### Home page
-* GET `/`
+### User profile page
+- `/profile`
 
-## `/products`
 ### Products page
-* View products - GET `/products`
-* Add a product - POST `/products`
-* View a specific product and its details - GET `/products/<int:productId>`
-* Edit a product - PUT `/products/<int:productId>`
-* Delete a product - DELETE `/products/<int:productId>`
+- View all products - `/products`
+- Add product - `/products/new`
+- View a specific product and its details - `/products/:productId`
+- Edit a product - `/products/:productId/edit`
 
-## `/cart`
 ### Cart page
-* View cart - GET `/cart`
-* Edit a cart - PUT `/cart`
-* Empty cart - DELETE `/cart`
+- `/cart`
 
-## `/categories`
 ### Categories
-* View products based on Category - GET `/categories/<int:categoryId>/products`
+- `categories/:categoryname`
 
-# Bonus
-## `/orders`
+## Bonus
 ### Orders
-* View list of orders pertaining to a user - GET `/orders`
-* View a particular order - GET `/orders/<int:orderId>`
+* View list of orders pertaining to a user - `/orders`
+* View a particular order - `/orders/:orderId`
