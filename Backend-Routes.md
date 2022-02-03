@@ -24,7 +24,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - Empty cart - DELETE `/api/carts/<int:cartId>`
 
 ## Search
-- Search for a product based on keyword - 
+- Search for a product based on keyword - GET `products/search`
 
 ## Categories
 * View products based on Category - GET `/categories/<int:categoryId>/products`
