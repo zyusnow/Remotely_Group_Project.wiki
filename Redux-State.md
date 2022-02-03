@@ -15,6 +15,7 @@
  - DELETE_PRODUCT
  
 ### Redux State Example
+```
 users: {
       1: {
          id: 1,
@@ -63,3 +64,4 @@ users: {
          "Title cannot exceed 20 characters in length"
       ]
 },
+```
