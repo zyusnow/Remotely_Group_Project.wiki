@@ -11,7 +11,7 @@
 | hashedPassword | varchar   | not null                  |
 | email          | varchar   | not null, unique          |
 | createdAt      | timestamp | not null                  |
-| updatedAt      | timestamp | not null                  |
+
 
 ### `products`
 
@@ -19,7 +19,7 @@
 |-------------|-----------|-------------------------|
 | id          | int       | not null, pk, increment |
 | userId      | int       | not null, foreign key   |
-| image       | string    |                         |
+| imageUrl    | string    |                         |
 | price       | int       | not null                |
 | title       | string    | not null                |
 | description | string    |                         |
