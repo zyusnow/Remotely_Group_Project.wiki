@@ -6,14 +6,18 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Splash Page/ Home Page
 - GET `/`
 
-## `/session`
-### Users - Login and Logout
-- Login - POST `/api/session`
-- Logout - DELETE `/api/session`
+## `/auth`
+### Users - Login, Logout and Signup
+- Authenticates user - GET `/api/auth/`
+- Login - POST `/api/auth/login`
+- Logout - GET `/api/auth/logout`
+- Signup - POST `/api/auth/signup`
+- Unauthorized - POST `/api/auth/unauthorized`
 
 ## `/users`
-### Users - Signup
-- Signup - POST `/api/users`
+### Users page
+- GET `/api/users`
+- GET `/api/<int:id>`
 
 ## `/products`
 ### Products page
@@ -26,12 +30,12 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Search
 - Search for a product based on keyword - GET `/api/products/search`
 
-## `/carts`
+## `/cart`
 ### Cart page
-- View cart - GET `/api/carts/<int:cartId>`
-- Add a cart - POST `/api/carts/<int:cartId>`
-- Edit a cart - PUT `/api/carts/<int:cartId>`
-- Empty cart - DELETE `/api/carts/<int:cartId>`
+- View cart - GET `/api/cart/<int:cartId>`
+- Add a cart - POST `/api/cart/<int:cartId>`
+- Edit a cart - PUT `/api/cart/<int:cartId>`
+- Empty cart - DELETE `/api/cart/<int:cartId>`
 
 ## `/reviews`
 ### Reviews
